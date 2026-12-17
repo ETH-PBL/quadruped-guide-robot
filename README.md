@@ -17,20 +17,7 @@ Davide Plozza\*, Pietro Bonazzi\*, Leonard Lochte-Holtgreven, Alireza Darvishy, 
 ## Citation
 
 ```bibtex
-@inproceedings{plozza2027quadruped,
-  title     = {A Quadrupedal Guide Robot for Multi-Floor Indoor
-               Navigation with Blind and Low-Vision Users},
-  author    = {Plozza, Davide and Bonazzi, Pietro and
-               Lochte-Holtgreven, Leonard and Darvishy, Alireza and
-               Magno, Michele},
-  booktitle = {Proceedings of the 2027 ACM/IEEE International
-               Conference on Human-Robot Interaction},
-  series    = {HRI '27},
-  year      = {2027},
-  location  = {Santa Clara, CA, USA},
-  publisher = {Association for Computing Machinery},
-  address   = {New York, NY, USA},
-  doi       = {10.1145/3833868.3874446}
+Coming soon
 }
 ```
 
