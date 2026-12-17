@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users | HRI 2027</title>
+  <meta name="description" content="A quadrupedal guide robot that takes spoken destinations, guides users through a rigid handle across a multi-floor building including elevators, and answers spoken questions about the scene. Evaluated with 20 blind and low-vision participants. HRI 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users">
+  <meta property="og:description" content="Spoken destinations, physical guidance, elevator rides and on-demand scene description, evaluated with 20 blind and low-vision participants. HRI 2027.">
+  <meta property="og:url" content="https://eth-pbl.github.io/quadruped-guide-robot/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="hero">
+    <p class="venue">HRI 2027 &middot; Santa Clara, CA, USA</p>
+    <h1>A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users</h1>
+
+    <ul class="authors" aria-label="Authors">
+      <li><a href="https://orcid.org/0009-0002-1197-951X">Davide Plozza</a><sup aria-hidden="true">1,*</sup><span class="visually-hidden">, ETH Zurich, equal contribution</span></li>
+      <li><a href="https://orcid.org/0009-0009-3970-3305">Pietro Bonazzi</a><sup aria-hidden="true">1,*</sup><span class="visually-hidden">, ETH Zurich, equal contribution</span></li>
+      <li><a href="https://orcid.org/0009-0008-5751-7584">Leonard Lochte-Holtgreven</a><sup aria-hidden="true">1</sup><span class="visually-hidden">, ETH Zurich</span></li>
+      <li><a href="https://orcid.org/0000-0002-7402-5206">Alireza Darvishy</a><sup aria-hidden="true">2</sup><span class="visually-hidden">, Zurich University of Applied Sciences</span></li>
+      <li><a href="https://orcid.org/0000-0003-0368-8923">Michele Magno</a><sup aria-hidden="true">1</sup><span class="visually-hidden">, ETH Zurich</span></li>
+    </ul>
+    <ul class="affiliations" aria-hidden="true">
+      <li><sup>1</sup>ETH Zurich</li>
+      <li><sup>2</sup>Zurich University of Applied Sciences</li>
+      <li><sup>*</sup>Equal contribution</li>
+    </ul>
+
+    <nav class="resources" aria-label="Paper resources">
+      <ul>
+        <li><span class="pending">Paper <span class="note">coming soon</span></span></li>
+        <li><span class="pending">Video <span class="note">coming soon</span></span></li>
+        <li><span class="pending">Code <span class="note">coming soon</span></span></li>
+        <li><a class="button" href="#citation">BibTeX</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <p>Guide robots for blind and low-vision (BLV) travelers must do more than follow collision-free routes. When traversing a building requires actions the robot cannot perform, such as operating elevator controls, travel depends on handoffs between robot and user. We present a quadrupedal guide robot that accepts and confirms spoken destinations, plans routes through a mapped multi-floor building, physically guides users through a rigid handle, manages elevator entry, exit, and floor detection while the user operates the controls, and answers spoken questions about the scene.</p>
+      <p>Speech, language, and vision processing run entirely onboard, so no audio or images leave the robot and, once a route has been obtained, guidance does not depend on network connectivity.</p>
+      <p>We deployed the system and evaluated it with 20 BLV participants completing 60 prescribed navigation tasks in an occupied university building. All tasks were completed, 44 without documented experimenter intervention. We analyzed the 28 interventions by the assistance given, the system function involved, and the point on the route at which each occurred. Twenty-one occurred between elevator call and exit, and 10 of 20 multi-floor tasks required assistance locating or operating an elevator button, although the robot identified the destination floor correctly in every transition. Participants reported a mean System Usability Scale score of 85.5 (SD 8.3). The findings demonstrate integrated multi-floor guidance while showing that user-operated infrastructure remains part of the system design problem, motivating explicit non-visual support for controls and coupled robot&ndash;user elevator maneuvers.</p>
+    </section>
+
+    <section aria-labelledby="code-heading">
+      <h2 id="code-heading">Code</h2>
+      <p>The code and the locomotion training configuration will be released in the <a href="https://github.com/ETH-PBL/quadruped-guide-robot">GitHub repository</a>.</p>
+    </section>
+
+    <section id="citation" aria-labelledby="citation-heading">
+      <h2 id="citation-heading">Citation</h2>
+      <div class="bibtex">
+        <pre id="bibtex-text" tabindex="0" aria-label="BibTeX entry"><code>@inproceedings{plozza2027quadruped,
+  title     = {A Quadrupedal Guide Robot for Multi-Floor Indoor
+               Navigation with Blind and Low-Vision Users},
+  author    = {Plozza, Davide and Bonazzi, Pietro and
+               Lochte-Holtgreven, Leonard and Darvishy, Alireza and
+               Magno, Michele},
+  booktitle = {Proceedings of the 2027 ACM/IEEE International
+               Conference on Human-Robot Interaction},
+  series    = {HRI '27},
+  year      = {2027},
+  location  = {Santa Clara, CA, USA},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3833868.3874446}
+}</code></pre>
+        <button type="button" id="copy-bibtex" hidden>Copy BibTeX</button>
+        <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="https://pbl.ee.ethz.ch/">Center for Project-Based Learning, ETH Zurich</a> &middot; <a href="https://github.com/ETH-PBL/quadruped-guide-robot">Source on GitHub</a></p>
+  </footer>
+
+  <script>
+    (function () {
+      var button = document.getElementById('copy-bibtex');
+      var status = document.getElementById('copy-status');
+      var text = document.getElementById('bibtex-text').innerText;
+      if (!navigator.clipboard) return;
+      button.hidden = false;
+      button.addEventListener('click', function () {
+        navigator.clipboard.writeText(text).then(function () {
+          status.textContent = 'BibTeX copied to clipboard.';
+        }, function () {
+          status.textContent = 'Copy failed. Select the text above and copy it manually.';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
